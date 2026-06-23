@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+}
+
+/* --- HEADER --- */
+header {
+  background-color: #1a6fa8;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+header p {
+  font-size: 16px;
+  margin-top: 6px;
+}
+
+/* --- NAV --- */
+nav {
+  background-color: #145a8a;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- SECTIONS --- */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+section h2 {
+  font-size: 24px;
+  color: #1a6fa8;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #1a6fa8;
+  padding-bottom: 6px;
+}
+
+section p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* --- STATS BOX --- */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.stat-box {
+  background-color: #1a6fa8;
+  color: white;
+  text-align: center;
+  padding: 20px 30px;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 140px;
+}
+
+.stat-box h3 {
+  font-size: 28px;
+}
+
+.stat-box p {
+  font-size: 13px;
+  color: #cce5ff;
+  margin-top: 4px;
+}
+
+/* --- PROGRAM CARDS --- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.card h3 {
+  font-size: 17px;
+  color: #1a6fa8;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* --- DONATE SECTION --- */
+#donate {
+  background-color: #e8f4ff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+}
+
+#donate h2 {
+  font-size: 24px;
+  color: #1a6fa8;
+  margin-bottom: 10px;
+}
+
+#donate p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.donate-btn {
+  display: inline-block;
+  background-color: #f4862a;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.donate-btn:hover {
+  background-color: #d36e1a;
+}
+
+/* --- CONTACT --- */
+#contact p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: #1a6fa8;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+}
